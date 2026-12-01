@@ -1,7 +1,0 @@
-CONFIDENTIALITÉ — SLIME FORUM
-
-SLIME FORUM demande un pseudo et un mot de passe. Les mots de passe sont stockés sous forme de hachages PBKDF2 côté serveur. Les sessions utilisent des jetons aléatoires transmis via HTTPS.
-
-Le service stocke les comptes, messages, réponses et données nécessaires à la modération. Le client conserve un identifiant aléatoire d'installation pour les fonctions de modération. Il ne lit pas les numéros de série matériels.
-
-Le pseudo et les messages sont visibles par les autres utilisateurs du forum. N'y publie pas d'informations privées.
