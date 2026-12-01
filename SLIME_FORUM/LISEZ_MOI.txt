@@ -1,0 +1,13 @@
+SLIME FORUM
+
+Windows : WINDOWS/SLIME_FORUM_WINDOWS.bat
+Linux : LINUX/SLIME_FORUM_LINUX.sh
+macOS : MACOS/SLIME_FORUM_MAC.command
+
+Au premier démarrage, choisis « Créer un compte », puis un pseudo et un mot de passe d'au moins 8 caractères. Le pseudo est unique, sans distinction entre majuscules et minuscules. Tu peux choisir un compte membre ou, si le rôle est encore libre, un compte Créateur. Le mot de passe choisi à l'inscription Créateur sert aussi à ouvrir tous les outils Créateur. Les connexions suivantes utilisent les mêmes identifiants.
+
+Un seul compte Créateur peut être créé. Si un compte Créateur existe déjà sur le serveur, inscris-toi comme membre. Les comptes existants sont conservés. Les mots de passe et les comptes sont enregistrés côté serveur sous forme protégée. Ne partage jamais ton mot de passe.
+
+Le client vérifie les mises à jour GitHub au démarrage et redémarre avec la version la plus récente. Une connexion Internet est nécessaire pour cette vérification. La première version avec mise à jour automatique doit être installée une fois sur les ordinateurs qui ont une ancienne copie.
+
+Le serveur utilisé par Render se trouve dans SERVER_RENDER_MODERATION_V2. Pour conserver les comptes et les messages après redémarrage, Render doit utiliser une base PostgreSQL persistante via DATABASE_URL.
