@@ -1,0 +1,18 @@
+SLIME FORUM — ORGANISATION DU MENU
+
+01 > Voir les messages — Salon Général
+02 > Publier une info — Salon Général
+03 > < SALONS >
+04 > Outils du forum
+05 > Quitter
+
+Le Salon Général reste le forum principal.
+Publier une info envoie directement dans le Salon Général.
+
+Le menu 03 < SALONS > contient :
+- salons communautaires
+- création de salons communautaires
+
+Les salons privés du personnel restent accessibles uniquement
+dans l'espace Staff / Admin / Créateur via :
+< SALONS RÉSERVÉS AU PERSONNEL >

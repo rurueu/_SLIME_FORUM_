@@ -1,0 +1,15 @@
+SLIME FORUM — SALONS PERSONNEL PRIVÉS
+
+Public :
+- Ne voit que les salons communautaires.
+- Ne peut pas lister, lire ou publier dans les salons du personnel.
+
+Créateur / Admin / Staff :
+- Dans l'espace personnel apparaît :
+  < SALONS RÉSERVÉS AU PERSONNEL >
+- Cette section permet :
+  01 Voir / rechercher les salons du personnel
+  02 Créer un salon réservé au personnel
+  03 Retour
+
+Les routes serveur des salons du personnel exigent une authentification personnel valide.
