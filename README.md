@@ -1,91 +1,86 @@
-<div align="center">
-  <img src="assets/slime-forum-logo.png" alt="Logo néon de SLIME FORUM dans une fenêtre terminal" width="440">
-  <h1>SLIME FORUM</h1>
-  <p><strong>Le forum en ligne au look terminal hacker.</strong><br>Discute, réponds et retrouve la communauté depuis ton ordinateur.</p>
+<!-- LOGO DU PROJET : ajoute ton image ici, juste avant le titre. Exemple :
+<p align="center"><img src="assets/mon-logo.png" alt="Logo SLIME FORUM" width="360"></p>
+-->
 
-  <img src="https://img.shields.io/badge/WINDOWS-CLIENT-1684FC?style=for-the-badge&logo=windows&logoColor=white" alt="Client Windows">
-  <img src="https://img.shields.io/badge/LINUX-CLIENT-39D98A?style=for-the-badge&logo=linux&logoColor=07130F" alt="Client Linux">
-  <img src="https://img.shields.io/badge/macOS-CLIENT-B9A2FF?style=for-the-badge&logo=apple&logoColor=101018" alt="Client macOS">
-  <img src="https://img.shields.io/badge/FLASK-SERVER-FFCB66?style=for-the-badge&logo=flask&logoColor=101018" alt="Serveur Flask">
+<div align="center">
+  <h1>🟢 SLIME FORUM</h1>
+  <p><strong>Le forum communautaire au style terminal hacker.</strong><br>
+  Discute, réponds et retrouve la communauté depuis ton ordinateur.</p>
+
+  <img src="https://img.shields.io/badge/Windows-supported-1684FC?style=for-the-badge&logo=windows&logoColor=white" alt="Windows pris en charge">
+  <img src="https://img.shields.io/badge/Linux-supported-39D98A?style=for-the-badge&logo=linux&logoColor=07130F" alt="Linux pris en charge">
+  <img src="https://img.shields.io/badge/macOS-supported-B9A2FF?style=for-the-badge&logo=apple&logoColor=101018" alt="macOS pris en charge">
+  <br>
+  <img src="https://img.shields.io/badge/PYTHON-3-FFD43B?style=flat-square&logo=python&logoColor=222222" alt="Python 3">
+  <img src="https://img.shields.io/badge/FLASK-SERVER-FFFFFF?style=flat-square&logo=flask&logoColor=111111" alt="Serveur Flask">
+  <img src="https://img.shields.io/badge/POSTGRESQL-PERSISTENT_DB-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
 </div>
 
 <br>
 
-## 🟢 À propos
+## 🧪 Présentation
 
-SLIME FORUM est un forum partagé entre plusieurs systèmes. Le client s’utilise dans un terminal et communique avec un serveur commun pour afficher les publications, les réponses et les salons.
+**SLIME FORUM** est un forum en ligne accessible depuis Windows, Linux et macOS. Les clients utilisent une interface de terminal et se connectent au même serveur pour partager les discussions.
 
-## ⚡ Ce que tu peux faire
+## ✨ Fonctionnalités
 
-| Fonction | Description |
-| --- | --- |
-| 💬 Discussions | Publier des messages et répondre aux publications. |
-| 🧩 Salons | Rejoindre et créer des espaces de discussion. |
-| 👤 Comptes | Choisir un pseudo unique et protéger son compte par mot de passe. |
-| 👑 Espace Créateur | Utiliser les outils Créateur si le rôle est libre et attribué à ton compte. |
-| 🔄 Mises à jour | Le client vérifie les mises à jour au démarrage. |
+| | Fonction | Détail |
+|:---:|---|---|
+| 💬 | Discussions | Publie des messages et réponds aux publications. |
+| 🧩 | Salons | Retrouve les espaces de discussion de la communauté. |
+| 👤 | Comptes | Choisis un pseudo unique et protège ton compte par mot de passe. |
+| 🔄 | Mises à jour | Le client vérifie les mises à jour au démarrage. |
+| 🖥️ | Multi-système | Utilise le forum sur Windows, Linux ou macOS. |
 
-## 🚀 Démarrage rapide
+## 🚀 Installation et démarrage
 
-Télécharge le projet et lance le programme correspondant à ton système :
+Télécharge le projet, puis lance le client correspondant à ton système.
 
-### 🪟 Windows
+<details>
+<summary>🪟 Windows</summary>
+<br>
+Installe Python 3 si nécessaire, puis double-clique sur <code>WINDOWS/SLIME_FORUM_WINDOWS.bat</code>.
+</details>
 
-Double-clique sur `WINDOWS/SLIME_FORUM_WINDOWS.bat`. Python 3 doit être installé.
-
-### 🐧 Linux
+<details>
+<summary>🐧 Linux</summary>
 
 ```bash
 cd LINUX
 chmod +x SLIME_FORUM_LINUX.sh
 ./SLIME_FORUM_LINUX.sh
 ```
+</details>
 
-### 🍎 macOS
-
-Dans Terminal :
+<details>
+<summary>🍎 macOS</summary>
 
 ```bash
 cd MACOS
 chmod +x SLIME_FORUM_MAC.command
 ./SLIME_FORUM_MAC.command
 ```
+</details>
 
-Au premier lancement, sélectionne **Créer un compte**. Choisis ton pseudo et un mot de passe d’au moins 8 caractères, puis confirme-le. Les pseudos sont uniques, même si les majuscules et minuscules diffèrent.
+### 🔐 Créer ton compte
 
-## 👑 Compte Créateur
+Au premier lancement, sélectionne **Créer un compte**, choisis ton pseudo et un mot de passe d’au moins 8 caractères, puis confirme-le. Chaque pseudo est unique, sans distinction entre majuscules et minuscules.
 
-À l’inscription, choisis **Compte Créateur** si ce rôle est encore libre. Le mot de passe défini pendant l’inscription te donne accès aux outils Créateur. Un seul compte Créateur peut exister sur le serveur. Les comptes déjà créés restent utilisables.
+## 🌍 Une communauté, plusieurs systèmes
 
-## 🖥️ Serveur et déploiement
+Les clients Windows, Linux et macOS rejoignent le même forum. Crée un compte depuis le client pour participer aux discussions.
 
-Le serveur Flask se trouve dans `SERVER_RENDER_MODERATION_V2`. Pour Render, utilise :
-
-| Paramètre | Valeur |
-| --- | --- |
-| Root Directory | `SLIME_FORUM/SERVER_RENDER_MODERATION_V2` |
-| Build Command | `pip install -r requirements.txt` |
-| Start Command | `gunicorn server:app` |
-
-Configure `DATABASE_URL` avec une base PostgreSQL persistante pour conserver les comptes, les publications et les salons après les redémarrages et les déploiements.
-
-## 🛡️ Sécurité
-
-- Les mots de passe des comptes sont conservés sous forme de hachages côté serveur.
-- Ne partage jamais ton mot de passe.
-- Conserve les secrets du serveur dans les variables d’environnement du service.
-- Utilise une base PostgreSQL persistante pour garder les données après un redéploiement.
-
-## 📁 Organisation du projet
+## 📁 Structure du projet
 
 ```text
-assets/                         Logo PNG et SVG
-WINDOWS/                        Client et lanceur Windows
-LINUX/                          Client et lanceur Linux
-MACOS/                          Client et lanceur macOS
-SERVER_RENDER_MODERATION_V2/    Serveur et configuration Render
+assets/   Images du projet
+WINDOWS/  Client et lanceur Windows
+LINUX/    Client et lanceur Linux
+MACOS/    Client et lanceur macOS
 ```
 
 <div align="center">
-  <sub>SLIME FORUM · Connecte-toi. Entre dans la discussion. 🟢</sub>
+  <br>
+  <strong>🟢 SLIME FORUM</strong><br>
+  <sub>Connecte-toi. Entre dans la discussion.</sub>
 </div>
