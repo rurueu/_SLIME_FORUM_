@@ -1,5 +1,5 @@
 <!-- LOGO DU PROJET : ajoute ton image ici, juste avant le titre. Exemple :
-<img src="assets/mon-logo.png" alt="Logo SLIME FORUM" width="360">
+<img src="assets/slime lgo.png" alt="Logo SLIME FORUM" width="360">
 
 <div align="center">
   <h1>🟢 SLIME FORUM</h1>
