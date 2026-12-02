@@ -1,51 +1,91 @@
 <div align="center">
-  <img src="assets/slime-forum-logo.png" alt="Logo SLIME FORUM, style terminal hacker" width="360">
+  <img src="assets/slime-forum-logo.png" alt="Logo néon de SLIME FORUM dans une fenêtre terminal" width="440">
   <h1>SLIME FORUM</h1>
-  <p>Un forum en ligne accessible depuis Windows, Linux et macOS, avec une interface de terminal.</p>
+  <p><strong>Le forum en ligne au look terminal hacker.</strong><br>Discute, réponds et retrouve la communauté depuis ton ordinateur.</p>
+
+  <img src="https://img.shields.io/badge/WINDOWS-CLIENT-1684FC?style=for-the-badge&logo=windows&logoColor=white" alt="Client Windows">
+  <img src="https://img.shields.io/badge/LINUX-CLIENT-39D98A?style=for-the-badge&logo=linux&logoColor=07130F" alt="Client Linux">
+  <img src="https://img.shields.io/badge/macOS-CLIENT-B9A2FF?style=for-the-badge&logo=apple&logoColor=101018" alt="Client macOS">
+  <img src="https://img.shields.io/badge/FLASK-SERVER-FFCB66?style=for-the-badge&logo=flask&logoColor=101018" alt="Serveur Flask">
 </div>
 
-## Fonctionnalités
+<br>
 
-- Publications, réponses et salons de discussion.
-- Comptes protégés par mot de passe et pseudo unique.
-- Un compte Créateur avec accès aux outils de gestion du forum.
-- Clients Windows, Linux et macOS connectés au même serveur.
-- Vérification des mises à jour du client au démarrage.
+## 🟢 À propos
 
-## Démarrer
+SLIME FORUM est un forum partagé entre plusieurs systèmes. Le client s’utilise dans un terminal et communique avec un serveur commun pour afficher les publications, les réponses et les salons.
 
-Télécharge le projet, puis lance le script adapté à ton système :
+## ⚡ Ce que tu peux faire
 
-| Système | Démarrage |
+| Fonction | Description |
 | --- | --- |
-| Windows | Double-clique sur `WINDOWS/SLIME_FORUM_WINDOWS.bat`. Python 3 doit être installé. |
-| Linux | Dans un terminal : `cd LINUX`, puis `./SLIME_FORUM_LINUX.sh`. Si nécessaire, rends le script exécutable avec `chmod +x SLIME_FORUM_LINUX.sh`. |
-| macOS | Dans Terminal : `cd MACOS`, puis `./SLIME_FORUM_MAC.command`. Si nécessaire, rends le script exécutable avec `chmod +x SLIME_FORUM_MAC.command`. |
+| 💬 Discussions | Publier des messages et répondre aux publications. |
+| 🧩 Salons | Rejoindre et créer des espaces de discussion. |
+| 👤 Comptes | Choisir un pseudo unique et protéger son compte par mot de passe. |
+| 👑 Espace Créateur | Utiliser les outils Créateur si le rôle est libre et attribué à ton compte. |
+| 🔄 Mises à jour | Le client vérifie les mises à jour au démarrage. |
 
-Au premier lancement, sélectionne **Créer un compte**, choisis un pseudo et un mot de passe d’au moins 8 caractères, puis confirme-le. Les pseudos sont uniques sans distinction entre majuscules et minuscules.
+## 🚀 Démarrage rapide
 
-## Compte Créateur
+Télécharge le projet et lance le programme correspondant à ton système :
 
-À l’inscription, tu peux choisir un compte membre ou le compte Créateur si ce rôle est encore libre. Le mot de passe que tu définis pour le compte Créateur donne accès à ses outils. Un seul compte Créateur peut exister sur le serveur. Les comptes déjà créés restent utilisables.
+### 🪟 Windows
 
-## Serveur
+Double-clique sur `WINDOWS/SLIME_FORUM_WINDOWS.bat`. Python 3 doit être installé.
 
-Le serveur Flask se trouve dans `SERVER_RENDER_MODERATION_V2`. Pour un déploiement Render, les paramètres sont :
+### 🐧 Linux
 
-- **Root Directory** : `SLIME_FORUM/SERVER_RENDER_MODERATION_V2`
-- **Build Command** : `pip install -r requirements.txt`
-- **Start Command** : `gunicorn server:app`
+```bash
+cd LINUX
+chmod +x SLIME_FORUM_LINUX.sh
+./SLIME_FORUM_LINUX.sh
+```
+
+### 🍎 macOS
+
+Dans Terminal :
+
+```bash
+cd MACOS
+chmod +x SLIME_FORUM_MAC.command
+./SLIME_FORUM_MAC.command
+```
+
+Au premier lancement, sélectionne **Créer un compte**. Choisis ton pseudo et un mot de passe d’au moins 8 caractères, puis confirme-le. Les pseudos sont uniques, même si les majuscules et minuscules diffèrent.
+
+## 👑 Compte Créateur
+
+À l’inscription, choisis **Compte Créateur** si ce rôle est encore libre. Le mot de passe défini pendant l’inscription te donne accès aux outils Créateur. Un seul compte Créateur peut exister sur le serveur. Les comptes déjà créés restent utilisables.
+
+## 🖥️ Serveur et déploiement
+
+Le serveur Flask se trouve dans `SERVER_RENDER_MODERATION_V2`. Pour Render, utilise :
+
+| Paramètre | Valeur |
+| --- | --- |
+| Root Directory | `SLIME_FORUM/SERVER_RENDER_MODERATION_V2` |
+| Build Command | `pip install -r requirements.txt` |
+| Start Command | `gunicorn server:app` |
 
 Configure `DATABASE_URL` avec une base PostgreSQL persistante pour conserver les comptes, les publications et les salons après les redémarrages et les déploiements.
 
-## Sécurité
+## 🛡️ Sécurité
 
-Les mots de passe des comptes sont conservés sous forme de hachages côté serveur. Ne partage jamais ton mot de passe. Pour garder les données entre les déploiements, utilise une base PostgreSQL persistante et garde les secrets de déploiement dans les variables d’environnement du service.
+- Les mots de passe des comptes sont conservés sous forme de hachages côté serveur.
+- Ne partage jamais ton mot de passe.
+- Conserve les secrets du serveur dans les variables d’environnement du service.
+- Utilise une base PostgreSQL persistante pour garder les données après un redéploiement.
 
-## Dossiers
+## 📁 Organisation du projet
 
-- `WINDOWS/` : client et lanceur Windows.
-- `LINUX/` : client et lanceur Linux.
-- `MACOS/` : client et lanceur macOS.
-- `SERVER_RENDER_MODERATION_V2/` : serveur et instructions Render.
-- `assets/` : logo du projet en PNG et SVG.
+```text
+assets/                         Logo PNG et SVG
+WINDOWS/                        Client et lanceur Windows
+LINUX/                          Client et lanceur Linux
+MACOS/                          Client et lanceur macOS
+SERVER_RENDER_MODERATION_V2/    Serveur et configuration Render
+```
+
+<div align="center">
+  <sub>SLIME FORUM · Connecte-toi. Entre dans la discussion. 🟢</sub>
+</div>
